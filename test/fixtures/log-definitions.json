@@ -1,0 +1,86 @@
+{
+  "categories": {
+    "activity": "Activity",
+    "settings": "Settings",
+    "storage": "Storage"
+  },
+  "categoryTypes": {
+    "activity": ["userAccess", "userAndDriveManagement", "fileActivity"],
+    "settings": [
+      "backups",
+      "snapshots",
+      "sharedLinks",
+      "fileServices",
+      "driveEncryption",
+      "fanMode",
+      "directoryIntegration"
+    ],
+    "storage": ["storagePool", "drive", "ssdCache", "scrubbing"]
+  },
+  "types": {
+    "backups": "Backups",
+    "directoryIntegration": "Directory Integration",
+    "diskEnclosure": "Disk Enclosure",
+    "drive": "Drive",
+    "driveEncryption": "Drive Encryption",
+    "fanMode": "Fan Mode",
+    "fileActivity": "File Activity",
+    "fileServices": "File Services",
+    "hotSpare": "Hot Spare",
+    "iscsi": "iSCSI",
+    "scrubbing": "Data Scrubbing",
+    "sharedLinks": "Shared Links",
+    "snapshots": "Snapshots",
+    "ssdCache": "SSD Cache",
+    "storagePool": "Storage Pool",
+    "usbActivity": "USB Activity",
+    "userAccess": "User Access",
+    "userAndDriveManagement": "User and Drive Management"
+  },
+  "events": {
+    "SnapshotCreationFailedInsufficientStorageV1": {
+      "title": "Snapshot Creation Skipped",
+      "description": "A scheduled snapshot for {drive} was skipped due to insufficient storage space.",
+      "panels": [
+        {
+          "name": "drive",
+          "description": "{drive}"
+        }
+      ]
+    },
+    "StoragePoolFullV1": {
+      "title": "Storage Pool Full",
+      "description": "{storagePool} ({total}) is full. New data cannot be saved until you free up space or expand the pool.",
+      "panels": [
+        {
+          "name": "storagePool",
+          "description": "{storagePool}"
+        }
+      ]
+    },
+    "UniFiDriveAccessedFileServiceV1": {
+      "title": "UniFi Drive Accessed",
+      "description": "{user} accessed UniFi Drive via an {protocol} connection from {address}.",
+      "panels": [
+        {
+          "name": "targetUser",
+          "description": "{user}"
+        },
+        {
+          "name": "accessedFrom",
+          "description": "{protocol} connection {address}"
+        }
+      ]
+    },
+    "AdminAddedV1": {
+      "title": "Admin Added",
+      "description": "{admin} is now an admin.",
+      "panels": [
+        {
+          "name": "targetUser",
+          "description": "{admin}"
+        }
+      ]
+    }
+  }
+}

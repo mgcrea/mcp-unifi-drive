@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "unifi-drive": {
+      "command": "node",
+      "args": ["/absolute/path/to/mcp-unifi-drive/dist/cli.js"],
+      "env": {
+        "UNIFI_DRIVE_HOST": "192.168.1.2",
+        "UNIFI_DRIVE_USERNAME": "mcp",
+        "UNIFI_DRIVE_PASSWORD": "",
+        "UNIFI_DRIVE_ALLOW_WRITES": ""
+      }
+    }
+  }
+}

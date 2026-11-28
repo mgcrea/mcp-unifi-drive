@@ -1,0 +1,36 @@
+{
+  "err": null,
+  "type": "collection",
+  "data": [
+    {
+      "avatar": "",
+      "email": "sam@example.com",
+      "firstName": "Sam",
+      "fullName": "Sam Roe",
+      "id": "2ee26200-cdb4-44d5-a3c2-c2eadcc851d1",
+      "lastName": "Roe",
+      "username": "sroe"
+    },
+    {
+      "avatar": "",
+      "email": "",
+      "firstName": "mcp",
+      "fullName": "mcp",
+      "id": "a782df8e-97ed-4e4d-af3b-34f1955b89e8",
+      "lastName": "",
+      "username": "mcp"
+    },
+    {
+      "avatar": "",
+      "email": "alex@example.com",
+      "firstName": "Alex",
+      "fullName": "Alex L",
+      "id": "1f05f00e-9943-4aa3-92d0-fd1aec5c8364",
+      "lastName": "Doe",
+      "username": "adoe"
+    }
+  ],
+  "offset": 0,
+  "limit": 3,
+  "total": 3
+}

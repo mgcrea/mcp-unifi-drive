@@ -1,0 +1,15 @@
+{
+  "err": null,
+  "type": "collection",
+  "data": [
+    {
+      "id": "26e6e0b2-53fc-4b59-a5a3-01f644778383",
+      "name": "Drive Manager",
+      "type": "default",
+      "userIds": ["1f05f00e-9943-4aa3-92d0-fd1aec5c8364", "a782df8e-97ed-4e4d-af3b-34f1955b89e8"]
+    }
+  ],
+  "offset": 0,
+  "limit": 0,
+  "total": 1
+}

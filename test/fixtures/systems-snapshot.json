@@ -1,0 +1,96 @@
+{
+  "err": null,
+  "type": "single",
+  "data": {
+    "personal": [
+      {
+        "coverageSize": 0,
+        "deletionCount": 0,
+        "lastSnapshotTime": null,
+        "lockedCount": 0,
+        "maxCount": 0,
+        "nextSnapshotTime": null,
+        "pauseReason": "ErrSnapshotStorageLow",
+        "paused": true,
+        "restoreTriggerDisabled": false,
+        "restoringDrive": false,
+        "schedule": {
+          "interval": 0,
+          "weekdays": "",
+          "monthdays": "",
+          "firstRunTime": "",
+          "lastRunTime": "",
+          "enable": false
+        },
+        "settingId": null,
+        "storageProfile": {
+          "enable": true,
+          "id": "846b013f-6705-466c-99ff-b99dc28244aa"
+        },
+        "totalCount": 0,
+        "user": {
+          "firstName": "Alex",
+          "id": "1f05f00e-9943-4aa3-92d0-fd1aec5c8364",
+          "lastName": "Doe",
+          "username": "adoe"
+        }
+      }
+    ],
+    "shared": [
+      {
+        "coverageSize": 0,
+        "deletionCount": 0,
+        "lastSnapshotTime": null,
+        "lockedCount": 0,
+        "maxCount": 0,
+        "nextSnapshotTime": null,
+        "pauseReason": "ErrSnapshotStorageLow",
+        "paused": true,
+        "restoreTriggerDisabled": false,
+        "restoringDrive": false,
+        "schedule": {
+          "interval": 0,
+          "weekdays": "",
+          "monthdays": "",
+          "firstRunTime": "",
+          "lastRunTime": "",
+          "enable": false
+        },
+        "settingId": null,
+        "sharedDrive": {
+          "id": "8b2719c6-fc96-45d8-868f-a5c955ba3f75",
+          "name": "Public",
+          "status": "active"
+        },
+        "totalCount": 0
+      },
+      {
+        "coverageSize": 0,
+        "deletionCount": 0,
+        "lastSnapshotTime": "2026-10-25T00:01:53.208051+02:00",
+        "lockedCount": 0,
+        "maxCount": 64,
+        "nextSnapshotTime": "2026-11-29T00:00:00+01:00",
+        "pauseReason": "ErrSnapshotStorageLow",
+        "paused": true,
+        "restoreTriggerDisabled": false,
+        "restoringDrive": false,
+        "schedule": {
+          "interval": 60,
+          "weekdays": "*",
+          "monthdays": "",
+          "firstRunTime": "0:00",
+          "lastRunTime": "0:00",
+          "enable": true
+        },
+        "settingId": "5c04d643-59d6-416f-9ae3-3580c6fdfbeb",
+        "sharedDrive": {
+          "id": "4e88655c-d321-423a-a4e2-353f058d0259",
+          "name": "Shared_Drive",
+          "status": "active"
+        },
+        "totalCount": 64
+      }
+    ]
+  }
+}

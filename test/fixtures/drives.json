@@ -1,0 +1,79 @@
+{
+  "drives": [
+    {
+      "id": "8b2719c6-fc96-45d8-868f-a5c955ba3f75",
+      "type": "shared",
+      "name": "Public",
+      "status": "active",
+      "storagePoolId": "663bfa3f-464f-4a1d-9093-db062e8c5288",
+      "sambaRecycleEnabled": true,
+      "sambaRecycleStatus": "optimal",
+      "dataSync": "",
+      "recordSize": "",
+      "compressionLevel": "",
+      "deduplication": "",
+      "deduplicationEverEnabled": false,
+      "quota": 128,
+      "usage": 2713518080,
+      "role": "admin",
+      "protections": {
+        "encryptionStatus": "unencrypted",
+        "remoteBackupEnabled": false,
+        "snapshotEnabled": false
+      },
+      "memberCount": 3,
+      "nfsIsolated": false
+    },
+    {
+      "id": "4e88655c-d321-423a-a4e2-353f058d0259",
+      "type": "shared",
+      "name": "Shared_Drive",
+      "status": "active",
+      "storagePoolId": "663bfa3f-464f-4a1d-9093-db062e8c5288",
+      "sambaRecycleEnabled": false,
+      "sambaRecycleStatus": "",
+      "dataSync": "",
+      "recordSize": "",
+      "compressionLevel": "",
+      "deduplication": "",
+      "deduplicationEverEnabled": false,
+      "quota": -1,
+      "usage": 6809435963392,
+      "role": "admin",
+      "protections": {
+        "encryptionStatus": "unencrypted",
+        "remoteBackupEnabled": false,
+        "snapshotEnabled": true
+      },
+      "memberCount": 2,
+      "nfsIsolated": false
+    },
+    {
+      "id": "846b013f-6705-466c-99ff-b99dc28244aa",
+      "type": "personal",
+      "name": "adoe",
+      "status": "active",
+      "storagePoolId": "663bfa3f-464f-4a1d-9093-db062e8c5288",
+      "dataSync": "",
+      "recordSize": "",
+      "compressionLevel": "",
+      "deduplication": "",
+      "deduplicationEverEnabled": false,
+      "quota": -1,
+      "usage": 1178665484288,
+      "role": "",
+      "protections": {
+        "encryptionStatus": "unencrypted",
+        "remoteBackupEnabled": false,
+        "snapshotEnabled": false
+      },
+      "memberCount": 1,
+      "owner": {
+        "id": "1f05f00e-9943-4aa3-92d0-fd1aec5c8364",
+        "firstName": "Alex",
+        "lastName": "Doe",
+        "status": "active"
+      }
+    }
+  ]
+}

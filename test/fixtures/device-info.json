@@ -1,0 +1,53 @@
+{
+  "networkInterfaces": [
+    {
+      "interface": "ethernet",
+      "interfaceName": "enp0s0",
+      "connected": true,
+      "maxSpeed": "GbE",
+      "linkSpeed": "GbE",
+      "address": "192.168.1.2",
+      "mac": "00:11:22:33:44:55"
+    },
+    {
+      "interface": "sfp+",
+      "interfaceName": "enp0s1",
+      "connected": false,
+      "maxSpeed": "10 GbE",
+      "linkSpeed": ""
+    },
+    {
+      "interface": "sfp+",
+      "interfaceName": "enp0s2",
+      "connected": false,
+      "maxSpeed": "10 GbE",
+      "linkSpeed": ""
+    },
+    {
+      "interface": "aggregate-sfp+",
+      "interfaceName": "lag0",
+      "connected": false,
+      "maxSpeed": "10 GbE",
+      "linkSpeed": ""
+    }
+  ],
+  "usbs": null,
+  "version": "4.4.31",
+  "name": "UNAS Office",
+  "fabricName": "Office",
+  "fabricId": "019d00ee-1cf1-740a-8d14-4c9b7e875980",
+  "model": "UNASPRO4",
+  "startupTime": "2026-11-14T23:25:08Z",
+  "memory": {
+    "free": 771712,
+    "total": 8265408,
+    "available": 5823232
+  },
+  "cpu": {
+    "currentload": 0.11,
+    "temperature": 52
+  },
+  "firmwareVersion": "6.0.18",
+  "status": "STATE_RUNNING",
+  "sfpAggregation": false
+}

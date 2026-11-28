@@ -1,0 +1,153 @@
+{
+  "logs": [
+    {
+      "id": "16d8fa28-7004-58e7-9501-7d86c91b48a0",
+      "category": "settings",
+      "type": "snapshots",
+      "name": "SnapshotCreationFailedInsufficientStorageV1",
+      "severity": "high",
+      "data": {
+        "drive": "Shared_Drive"
+      },
+      "panels": {
+        "drive": {
+          "data": {
+            "type": "drive",
+            "data": {
+              "id": "4e88655c-d321-423a-a4e2-353f058d0259"
+            }
+          }
+        }
+      },
+      "createdAt": "2026-11-28T00:00:00.03293+01:00"
+    },
+    {
+      "id": "c2ad6e5a-436b-59b0-837b-33b6d5c6dbf5",
+      "category": "settings",
+      "type": "snapshots",
+      "name": "SnapshotCreationFailedInsufficientStorageV1",
+      "severity": "high",
+      "data": {
+        "drive": "Shared_Drive"
+      },
+      "panels": {
+        "drive": {
+          "data": {
+            "type": "drive",
+            "data": {
+              "id": "4e88655c-d321-423a-a4e2-353f058d0259"
+            }
+          }
+        }
+      },
+      "createdAt": "2026-11-27T00:00:00.031775+01:00"
+    },
+    {
+      "id": "dcf77e65-adaa-5e03-9e47-0d2b9d5da675",
+      "category": "settings",
+      "type": "snapshots",
+      "name": "SnapshotCreationFailedInsufficientStorageV1",
+      "severity": "high",
+      "data": {
+        "drive": "Shared_Drive"
+      },
+      "panels": {
+        "drive": {
+          "data": {
+            "type": "drive",
+            "data": {
+              "id": "4e88655c-d321-423a-a4e2-353f058d0259"
+            }
+          }
+        }
+      },
+      "createdAt": "2026-11-26T00:00:00.063121+01:00"
+    },
+    {
+      "id": "7163b68d-a89d-5e2c-9895-80d87e6a9ee9",
+      "category": "settings",
+      "type": "snapshots",
+      "name": "SnapshotCreationFailedInsufficientStorageV1",
+      "severity": "high",
+      "data": {
+        "drive": "Shared_Drive"
+      },
+      "panels": {
+        "drive": {
+          "data": {
+            "type": "drive",
+            "data": {
+              "id": "4e88655c-d321-423a-a4e2-353f058d0259"
+            }
+          }
+        }
+      },
+      "createdAt": "2026-11-25T00:00:00.022074+01:00"
+    },
+    {
+      "id": "a22ffce1-8735-5c07-9f66-99154c1d04fd",
+      "category": "settings",
+      "type": "snapshots",
+      "name": "SnapshotCreationFailedInsufficientStorageV1",
+      "severity": "high",
+      "data": {
+        "drive": "Shared_Drive"
+      },
+      "panels": {
+        "drive": {
+          "data": {
+            "type": "drive",
+            "data": {
+              "id": "4e88655c-d321-423a-a4e2-353f058d0259"
+            }
+          }
+        }
+      },
+      "createdAt": "2026-11-24T00:00:00.009838+01:00"
+    },
+    {
+      "id": "2bb31234-5203-5325-88c3-091afc960391",
+      "category": "storage",
+      "type": "storagePool",
+      "name": "StoragePoolFullV1",
+      "severity": "high",
+      "data": {
+        "total": "7.99 TB",
+        "storagePool": "Storage Pool 1"
+      },
+      "panels": {
+        "storagePool": {
+          "data": {
+            "type": "storagePool",
+            "data": {
+              "id": "663bfa3f-464f-4a1d-9093-db062e8c5288"
+            }
+          }
+        }
+      },
+      "createdAt": "2026-11-23T20:02:17.928282+01:00"
+    },
+    {
+      "id": "3b3bc2c1-71fb-5f31-a112-568a164e9b9f",
+      "category": "settings",
+      "type": "snapshots",
+      "name": "SnapshotCreationFailedInsufficientStorageV1",
+      "severity": "high",
+      "data": {
+        "drive": "Shared_Drive"
+      },
+      "panels": {
+        "drive": {
+          "data": {
+            "type": "drive",
+            "data": {
+              "id": "4e88655c-d321-423a-a4e2-353f058d0259"
+            }
+          }
+        }
+      },
+      "createdAt": "2026-11-23T00:00:00.021977+01:00"
+    }
+  ],
+  "nextToken": "AAZf3-vhMQ4="
+}

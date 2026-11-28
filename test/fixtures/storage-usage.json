@@ -1,0 +1,11 @@
+{
+  "663bfa3f-464f-4a1d-9093-db062e8c5288": {
+    "poolId": "663bfa3f-464f-4a1d-9093-db062e8c5288",
+    "used": 7992827707392,
+    "available": 524288,
+    "capacity": 7992828231680,
+    "usedByPersonalDrives": 1178665484288,
+    "usedBySharedDrives": 6812149481472,
+    "usedByM365": 196608
+  }
+}

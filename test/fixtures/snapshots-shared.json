@@ -1,0 +1,30 @@
+{
+  "err": null,
+  "type": "collection",
+  "data": [
+    {
+      "createdAt": "2026-10-25T00:01:53.208051+02:00",
+      "description": "Scheduled Snapshot",
+      "id": "9a2f4566-c37f-402e-819c-90250011279a",
+      "locked": false,
+      "name": ""
+    },
+    {
+      "createdAt": "2026-10-24T00:01:54.458946+02:00",
+      "description": "Scheduled Snapshot",
+      "id": "5f9297ba-31e6-4204-bcbc-6cdd2248a249",
+      "locked": false,
+      "name": ""
+    },
+    {
+      "createdAt": "2026-10-23T00:01:52.358466+02:00",
+      "description": "Scheduled Snapshot",
+      "id": "c147d07f-e895-4bce-9f66-5441cb30ef09",
+      "locked": false,
+      "name": ""
+    }
+  ],
+  "offset": 0,
+  "limit": 256,
+  "total": 3
+}

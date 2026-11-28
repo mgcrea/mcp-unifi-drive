@@ -1,0 +1,18 @@
+{
+  "err": null,
+  "type": "single",
+  "data": {
+    "console": {
+      "deviceId": "A89C6C04CD770000000009CF9F80000000000A5B556D0000000069705B04:1715759554",
+      "model": "UNASPRO4",
+      "name": "UNAS Office",
+      "sysId": "60007",
+      "timezone": "Europe/Paris"
+    },
+    "firmwareVersion": "6.0.18",
+    "hasInternet": true,
+    "remoteAccessEnabled": true,
+    "sshEnabled": true,
+    "version": "4.4.31"
+  }
+}
